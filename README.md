@@ -124,4 +124,4 @@ The Power BI report has four pages, connected with a sidebar navigator and share
 ## Author
 
 **Karim Hesham** · Junior Data Analyst
-[LinkedIn](https://linkedin.com/in/karim-hesham-847963300) · [GitHub](https://github.com/karimhesham11)
+[LinkedIn](https://linkedin.com/in/karim-hesham-847963300) · [GitHub](https://github.com/1karimhesham1)
